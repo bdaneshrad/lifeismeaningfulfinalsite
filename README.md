@@ -18,6 +18,7 @@ The website for lifeismeaningful.org. Plain HTML, CSS and one small script, publ
 ## Shared files
 - `site.css` fonts, the phone menu, focus outlines
 - `site.js` opens and closes the phone menu
+- `driver-stories.js` the 27 driver moments on `archive.html` (one consented moment per Meaning Driver, with its logo); a link can open one directly, for example `archive.html#driver-time`
 - `assets/` photos and logos
 - `fonts/` Cormorant Garamond and EB Garamond
 
