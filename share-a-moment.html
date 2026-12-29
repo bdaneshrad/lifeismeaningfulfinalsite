@@ -25,29 +25,13 @@ footer a:hover{color:#E3B25A}
 <body>
 <div style="font-family: 'EB Garamond', Georgia, serif; color: #221E18; background: #F7F2E9; font-size: 21px; line-height: 1.6">
 
-<nav class="site-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center; justify-content: space-between; padding: 18px clamp(20px, 6vw, 96px); border-bottom: 1px solid #221E18">
-<a href="./" aria-label="life is meaningful, home" style="display: flex; align-items: center; padding: 6px 0"><img src="assets/logo-ink.png" alt="life is meaningful" style="display: block; height: 40px; width: auto"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
-<div id="site-menu" class="menu" style="display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: baseline; font-size: 19px; font-style: italic">
-<a href="meaning-map.html" style="text-decoration: none; padding: 10px 0">Meaning Map</a>
-<a href="meaning-drivers.html" style="text-decoration: none; padding: 10px 0">Meaning Drivers</a>
-<a href="archive.html" style="text-decoration: none; padding: 10px 0">Archive</a>
-<a href="watch.html" style="text-decoration: none; padding: 10px 0">Watch</a>
-<a href="letter.html" style="text-decoration: none; padding: 10px 0">Letter</a>
-<a href="archetype.html" style="text-decoration: none; padding: 10px 0">Archetype</a>
-<a href="about.html" style="text-decoration: none; padding: 10px 0">About</a>
-<a href="share-a-moment.html" aria-current="page" style="padding: 10px 0">Share your moment</a>
-<a href="meaning-map.html" style="font-style: normal; text-decoration: none; background: #221E18; color: #F7F2E9; padding: 11px 20px">Begin your Meaning Map</a>
-</div>
-</nav>
-
-<section style="padding: clamp(56px, 7vw, 104px) clamp(20px, 6vw, 96px)">
+<a class="skip-link" href="#main">Skip to content</a><nav class="site-nav lim-nav" aria-label="Main"><a href="./" aria-label="life is meaningful, home"><img src="assets/logo-ink.png" alt="life is meaningful" width="120" height="40"></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button><div id="site-menu" class="menu"><a href="meaning-map.html">Meaning Map</a><a href="alignment-home.html">Alignment Home</a><details class="nav-group"><summary>Stories</summary><div class="nav-sub"><a href="watch.html">Watch</a><a href="archive.html">Archive</a><a href="share-a-moment.html" aria-current="page">Share Your Moment</a></div></details><details class="nav-group"><summary>Our Framework</summary><div class="nav-sub"><a href="meaning-drivers.html">Meaning Drivers</a><a href="circle-of-meaning.html">Circle of Meaning</a></div></details><a href="about.html">About</a><a href="letter.html">Letter</a><a class="cta primary nav-action" href="archetype.html">Free Meaning Quiz</a></div></nav><main id="main"><section style="padding: clamp(56px, 7vw, 104px) clamp(20px, 6vw, 96px)">
 <div style="max-width: 1128px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px 80px; align-items: start">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; color: #6A5F4E">Apply to share your moment</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(42px, 5vw, 72px); line-height: 1.04; text-wrap: balance">what is the most meaningful moment of your life?</h1>
-<p style="margin: 0">I sit down with people and ask them that one question, on camera. If you'd like to share yours, tell me a little about you here.</p>
-<p style="margin: 0">I read every application myself, and I'll email you if there's a filming day that fits.</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(42px, 5vw, 72px); line-height: 1.04; text-wrap: balance">What is the most meaningful moment of your life?</h1>
+<p style="margin: 0">I sit down with people from different walks of life and ask them that one question. If you’d like to share your story on camera, tell me a little about yourself and the moment you’d like to share.</p>
+<p style="margin: 0">I’ll be in touch if there is a filming opportunity that fits.</p>
 <div style="border-top: 1px solid #221E18; padding-top: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 19px">
 <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px">Before you apply</p>
 <p style="margin: 0">Your moment is filmed, and may be shared on Instagram, TikTok, YouTube and in the life is meaningful letter.</p>
@@ -62,7 +46,7 @@ footer a:hover{color:#E3B25A}
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="email" style="font-size: 18px">Email address</label><input id="email" name="email" type="email" required autocomplete="email" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; min-height: 54px; box-sizing: border-box; width: 100%"></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="city" style="font-size: 18px">Where you live</label><input id="city" name="city" type="text" required autocomplete="address-level2" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; min-height: 54px; box-sizing: border-box; width: 100%"></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="instagram" style="font-size: 18px">Instagram <span style="color: #5C5242">(optional)</span></label><input id="instagram" name="instagram" type="text" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; min-height: 54px; box-sizing: border-box; width: 100%"></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><label for="moment" style="font-size: 18px">Tell your moment as a story and the lesson you learned from it</label><textarea id="moment" name="moment" required rows="4" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; min-height: 54px; box-sizing: border-box; width: 100%; min-height: 130px; resize: vertical"></textarea></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><label for="moment" style="font-size: 18px">Tell your moment as a story and the lesson you learned from it</label><p class="form-note" id="moment-help">Share only what you’re comfortable sharing. You don’t need to have it all figured out.</p><textarea id="moment" name="moment" required rows="4" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; min-height: 54px; box-sizing: border-box; width: 100%; min-height: 130px; resize: vertical" aria-describedby="moment-help"></textarea></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="love" style="font-size: 18px">Tell me about the most meaningful love you've experienced and what it taught you <span style="color: #5C5242">(optional)</span></label><textarea id="love" name="love" rows="3" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; box-sizing: border-box; width: 100%; min-height: 110px; resize: vertical"></textarea></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="relationship" style="font-size: 18px">Tell me about the most meaningful relationship in your life and what it taught you <span style="color: #5C5242">(optional)</span></label><textarea id="relationship" name="relationship" rows="3" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; box-sizing: border-box; width: 100%; min-height: 110px; resize: vertical"></textarea></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><label for="lesson" style="font-size: 18px">Tell me a story that led to the most meaningful lesson you learned <span style="color: #5C5242">(optional)</span></label><textarea id="lesson" name="lesson" rows="3" style="font: inherit; padding: 12px 14px; border: 1px solid #221E18; background: #FFFDF8; color: #221E18; box-sizing: border-box; width: 100%; min-height: 110px; resize: vertical"></textarea></div>
@@ -73,13 +57,7 @@ footer a:hover{color:#E3B25A}
 </div>
 </section>
 
-<footer style="background: #221E18; padding: 36px clamp(20px, 6vw, 96px); display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; font-size: 18px; color: #D9D1C0">
-<span>life is meaningful · <em>your moments are the answer</em></span>
-<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
-<a href="circle-of-meaning.html" style="padding: 10px 0">Circle of Meaning</a><a href="share-a-moment.html" aria-current="page" style="padding: 10px 0">Apply to share your moment</a><a href="legal.html#privacy" style="padding: 10px 0">Privacy</a><a href="legal.html#terms" style="padding: 10px 0">Terms</a><a href="legal.html#refunds" style="padding: 10px 0">Refunds</a>
-</div>
-</footer>
-</div>
+</main><footer class="lim-footer"><div class="lim-wrap"><div class="footer-grid"><div><strong>life is meaningful</strong><p><em>your moments are the answer</em></p></div><div><h2>Discover</h2><a href="archetype.html">Meaning Archetype Quiz</a><a href="meaning-map.html">Meaning Map</a><a href="alignment-home.html">Alignment Home</a></div><div><h2>Explore</h2><a href="watch.html">Watch</a><a href="archive.html">Archive</a><a href="letter.html">Letter</a><a href="share-a-moment.html">Share Your Moment</a></div><div><h2>Our framework</h2><a href="meaning-drivers.html">Meaning Drivers</a><a href="circle-of-meaning.html">Circle of Meaning</a><a href="about.html">About</a></div><div><h2>Connect</h2><a href="https://www.instagram.com/lifeismeaningfulproject/">Instagram</a><a href="https://www.youtube.com/@Lifeismeaningfulproject">YouTube</a><a href="https://www.tiktok.com/@lifeismeaningfulproject">TikTok</a><a href="mailto:bennett@lifeismeaningful.org">Contact</a></div></div><div class="legal-links"><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a><a href="legal.html#refunds">Refunds</a></div></div></footer></div>
 <script src="site.js"></script>
 </body>
 </html>
